@@ -16,28 +16,25 @@
 
 **Lock input. Cap FPS. Stay protected while AFK.**
 
-A long-term, multi-version Fabric client mod for **Minecraft: Java Edition**. Enable the guard before stepping away and it locks keyboard and mouse input, caps the framerate, and automatically pauses the game or disconnects you when a configured danger is detected. Each Minecraft version is maintained on its own branch with its own build and release line.
+## Overview
+
+- A client-side Fabric mod designed for Hardcore and technical Minecraft AFK play. It is recommended for use with the [Tweakeroo mod](https://github.com/sakura-ryoko/tweakeroo). Enable the guard before stepping away and it locks keyboard and mouse input, caps the rendering framerate, and automatically pauses the game or disconnects you when a configured danger is detected.
+- YanoStar's AFK Guard is built around a simple idea: when you step away from the keyboard, the game should protect itself. Input locking, threat checks, and every pause or disconnect decision run locally on your client. Singleplayer uses the vanilla pause menu; multiplayer and LAN worlds disconnect instead of pretending the game can pause. Every detection check starts disabled, so you decide exactly what guards you.
+
+## Versions
+
+| Minecraft | Branch | Status | Latest release |
+| --- | --- | --- | --- |
+| 26.4 | — | Planned | — |
+| 26.3 | `26.3` | Supported | [v1.0.0-26.3](https://github.com/Plus-Plus-0109/yns-afk-guard/releases/tag/v1.0.0-26.3) |
+
+Use the branch and release that match your Minecraft version. Release tags use the format `v<mod-version>-<minecraft-version>`.
 
 ## Links
 
 - **Website:** [yanostar.com](https://yanostar.com/projects)
 - **Afdian:** [Support the author](https://afdian.com/a/plus-plus-0109)
 - **bilibili:** [Bilibili profile](https://space.bilibili.com/1849033938?spm_id_from=333.1007.0.0)
-
-## Minecraft Versions
-
-The latest stable version branch is this repository's default branch and carries the project-level documentation. New Minecraft versions are maintained on separate long-lived branches with their own releases.
-
-| Minecraft | Branch | Status | Latest release |
-| --- | --- | --- | --- |
-| 26.4 | — | Planned | — |
-| 26.3 | `26.3` (default) | Supported | [v1.0.0-26.3](https://github.com/Plus-Plus-0109/yns-afk-guard/releases/tag/v1.0.0-26.3) |
-
-Use the branch and release that match the Minecraft version you play. Release tags use the format `v<mod-version>-<minecraft-version>`, so the same mod version can ship for multiple Minecraft versions.
-
-## Overview
-
-YanoStar's AFK Guard is built around a simple idea: when you step away from the keyboard, the game should protect itself. Input locking, threat checks, and every pause or disconnect decision run locally on your client. Singleplayer uses the vanilla pause menu; multiplayer and LAN worlds disconnect instead of pretending the game can pause. Every detection check starts disabled, so you decide exactly what guards you.
 
 ### Design goals
 
@@ -101,8 +98,7 @@ YanoStar's AFK Guard is a **client-side Fabric mod**. Exact dependency and runti
 
 - **Configuration file:** `.minecraft/config/ynsafkguard.json`
 - **In-game GUI:** With Mod Menu installed, click the gear icon for YanoStar's AFK Guard in the mod list. You can also edit the JSON directly.
-- **Screen layout:** The top of the configuration screen shows the target version and usage notes. Settings are grouped under General, Status checks, Entity threats, and Fall detection.
-- **Enum selectors:** Left-click selects the next value and right-click selects the previous value.
+- **Screen layout:** Settings are grouped under General, Status checks, Entity threats, and Fall detection.
 - **Apply / Cancel / OK:** Clicking Apply or OK saves changes immediately, even while the guard is active; no restart or re-enable is needed. Cancel discards unsaved changes and restores the hotkey binding from before the screen was opened.
 
 | Setting | Values | Default |
