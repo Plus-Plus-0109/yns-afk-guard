@@ -1,0 +1,43 @@
+{
+	"schemaVersion": 1,
+	"id": "ynsafkguard",
+	"version": "${version}",
+	"name": "YanoStar's AFK Guard",
+	"description": "A client-side AFK protection mod for Minecraft 26.3: freeze input, cap the framerate, and pause or disconnect on damage, low health, hunger or totems, nearby creepers, ghast fireballs or dangerous falls.",
+	"authors": [
+		"Plus-Plus-0109"
+	],
+	"contact": {},
+	"license": "GPL-3.0-or-later",
+	"icon": "assets/ynsafkguard/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.yanostar.ynsafkguard.YnsAfkGuardClient"
+		],
+		"modmenu": [
+			"com.yanostar.ynsafkguard.integration.YnsAfkGuardModMenu"
+		]
+	},
+	"mixins": [
+		{
+			"config": "ynsafkguard.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": ">=26.3 <26.4",
+		"java": ">=25",
+		"fabric-api": "*",
+		"cloth-config": ">=26.3.159"
+	},
+	"recommends": {
+		"modmenu": ">=21.0.1"
+	},
+	"custom": {
+		"ynsafkguard": {
+			"minecraft": "26.3"
+		}
+	}
+}

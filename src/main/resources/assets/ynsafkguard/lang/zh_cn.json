@@ -1,0 +1,113 @@
+{
+	"key.ynsafkguard.toggle": "切换挂机保护",
+
+	"ynsafkguard.message.enabled": "挂机保护已开启",
+	"ynsafkguard.message.disabled": "挂机保护已关闭",
+	"ynsafkguard.message.triggered": "挂机保护已触发：%s",
+
+	"ynsafkguard.trigger.damage": "受到伤害",
+	"ynsafkguard.trigger.health": "血量低于设定阈值",
+	"ynsafkguard.trigger.hunger": "饱食度低于设定阈值",
+	"ynsafkguard.trigger.totem": "背包内不死图腾低于设定阈值",
+	"ynsafkguard.trigger.creeper": "苦力怕靠近",
+	"ynsafkguard.trigger.fireball": "恶魂火焰弹靠近",
+	"ynsafkguard.trigger.fall": "坠落高度达到危险值",
+
+	"ynsafkguard.hud.title": "挂机保护中",
+	"ynsafkguard.hud.triggered_title": "挂机保护已触发",
+	"ynsafkguard.hud.stats": "血量 %s/20   饱食度 %s/20   图腾 %s   %s FPS",
+	"ynsafkguard.hud.hint": "按 %s 或 ESC 解除",
+	"ynsafkguard.hud.reason": "触发原因：%s",
+
+	"ynsafkguard.disconnect.title": "挂机保护",
+	"ynsafkguard.disconnect.reason": "为保护你已自动断开连接：%s",
+
+	"ynsafkguard.config.title": "挂机保护设置",
+	"ynsafkguard.config.category": "保护",
+	"ynsafkguard.config.apply": "应用",
+	"ynsafkguard.config.cancel": "取消",
+	"ynsafkguard.config.ok": "确定",
+	"ynsafkguard.config.version": "适用版本：Minecraft 26.3（Fabric）",
+	"ynsafkguard.config.intro": "保护开启时可分别锁定键盘和鼠标（默认开启），并限制帧率。",
+	"ynsafkguard.config.mode.note": "每项检测都有三种模式：关、仅单人游戏、开。单人触发会暂停游戏并打开 ESC 菜单；“开”在多人服务器上触发时会断开连接。",
+
+	"ynsafkguard.config.section.general": "通用",
+	"ynsafkguard.config.section.status": "状态检测",
+	"ynsafkguard.config.section.entity": "实体威胁",
+	"ynsafkguard.config.section.fall": "坠落检测",
+
+	"ynsafkguard.config.hotkey": "热键",
+	"ynsafkguard.config.hotkey.tooltip": "点击后按下按键即可绑定；也可在“选项 → 控制 → 按键绑定”中修改。",
+
+	"ynsafkguard.config.fps": "保护时最高帧率",
+	"ynsafkguard.config.fps.value": "%s FPS",
+	"ynsafkguard.config.fps.tooltip": "范围 1–60，默认 10；只在保护开启时生效。",
+
+	"ynsafkguard.config.lockKeyboard": "锁定键盘输入",
+	"ynsafkguard.config.lockKeyboard.tooltip": "保护期间拦截除热键和 ESC 外的所有按键。",
+	"ynsafkguard.config.lockMouse": "锁定鼠标输入",
+	"ynsafkguard.config.lockMouse.tooltip": "保护期间冻结视角、左右键和滚轮。",
+
+	"ynsafkguard.config.hud": "显示状态 HUD",
+	"ynsafkguard.config.hud.tooltip": "显示挂机状态、血量、饱食度、图腾数量和帧率上限。",
+	"ynsafkguard.config.hudPosition": "HUD 位置",
+	"ynsafkguard.config.hudPosition.tooltip": "状态面板的显示位置。",
+	"ynsafkguard.hudPosition.top_left": "左上角",
+	"ynsafkguard.hudPosition.top_right": "右上角",
+	"ynsafkguard.hudPosition.bottom_left": "左下角",
+	"ynsafkguard.hudPosition.bottom_right": "右下角",
+	"ynsafkguard.hudPosition.center_lower": "居中偏下",
+	"ynsafkguard.hudPosition.center_upper": "居中偏上",
+
+	"ynsafkguard.config.damage": "受伤时暂停或断开连接（多人游戏）",
+	"ynsafkguard.config.damage.tooltip": "血量下降或受伤动画开始时立即触发。",
+
+	"ynsafkguard.config.health": "血量过低时暂停或断开连接（多人游戏）",
+	"ynsafkguard.config.health.tooltip": "血量低于阈值时触发。",
+	"ynsafkguard.config.health.threshold": "血量阈值",
+	"ynsafkguard.config.health.value": "%s / 20",
+	"ynsafkguard.config.health.threshold.tooltip": "以半心为单位：6 点 = 3 颗心。",
+
+	"ynsafkguard.config.hunger": "饱食度过低时暂停或断开连接（多人游戏）",
+	"ynsafkguard.config.hunger.tooltip": "饱食度低于阈值时触发。",
+	"ynsafkguard.config.hunger.threshold": "饱食度阈值",
+	"ynsafkguard.config.hunger.value": "%s / 20",
+	"ynsafkguard.config.hunger.threshold.tooltip": "以饥饿点为单位：6 点 = 3 个鸡腿。",
+
+	"ynsafkguard.config.totem": "图腾不足时暂停或断开连接（多人游戏）",
+	"ynsafkguard.config.totem.tooltip": "背包内不死图腾数量低于阈值时触发。",
+	"ynsafkguard.config.totem.threshold": "图腾阈值",
+	"ynsafkguard.config.totem.value": "%s",
+	"ynsafkguard.config.totem.threshold.tooltip": "统计背包、快捷栏和副手；设为 0 表示永不触发。",
+
+	"ynsafkguard.config.creeper": "苦力怕靠近时暂停或断开连接（多人游戏）",
+	"ynsafkguard.config.creeper.tooltip": "存活的苦力怕进入下方距离时触发。",
+	"ynsafkguard.config.creeper.distance": "苦力怕检测距离",
+	"ynsafkguard.config.creeper.value": "%s 格",
+	"ynsafkguard.config.creeper.distance.tooltip": "1–32 格，按直线距离计算。",
+
+	"ynsafkguard.config.fireball": "恶魂火焰弹靠近时暂停或断开连接（多人游戏）",
+	"ynsafkguard.config.fireball.tooltip": "恶魂发射的火焰弹进入下方距离时触发。",
+	"ynsafkguard.config.fireball.distance": "火焰弹检测距离",
+	"ynsafkguard.config.fireball.value": "%s 格",
+	"ynsafkguard.config.fireball.distance.tooltip": "1–48 格，只统计恶魂发射的火焰弹。",
+
+	"ynsafkguard.config.fall": "坠落超过阈值时暂停或断开连接（多人游戏）",
+	"ynsafkguard.config.fall.tooltip": "下落高度超过设定值时触发。",
+	"ynsafkguard.config.fall.auto": "自动计算致死摔落高度",
+	"ynsafkguard.config.fall.auto.tooltip": "根据当前血量和护甲估算阈值；开启后手动阈值不生效。不考虑保护/摔落保护附魔，因此会偏早触发而不是偏晚。",
+	"ynsafkguard.config.fall.percent": "自动模式触发比例",
+	"ynsafkguard.config.fall.percent.value": "%s%%",
+	"ynsafkguard.config.fall.percent.tooltip": "仅在开启自动计算时生效。100% 为估算致死高度，数值越低触发越早。",
+	"ynsafkguard.config.fall.height": "坠落高度阈值",
+	"ynsafkguard.config.fall.value": "%s 格",
+	"ynsafkguard.config.fall.height.tooltip": "仅在关闭自动计算时使用。",
+	"ynsafkguard.config.fall.height.tooltip.inactive": "自动计算已开启：此手动阈值不生效。",
+	"ynsafkguard.config.fall.note": "水中、岩浆、梯子、鞘翅滑翔、骑乘和创造飞行不会被判定为坠落。",
+
+	"ynsafkguard.config.note": "所有检测默认关闭。点击“应用”或“确定”后修改立即生效，无需重新开启保护。",
+
+	"ynsafkguard.mode.off": "关",
+	"ynsafkguard.mode.singleplayer": "仅单人游戏",
+	"ynsafkguard.mode.always": "开"
+}

@@ -1,0 +1,113 @@
+{
+	"key.ynsafkguard.toggle": "Toggle AFK Guard",
+
+	"ynsafkguard.message.enabled": "AFK Guard enabled",
+	"ynsafkguard.message.disabled": "AFK Guard disabled",
+	"ynsafkguard.message.triggered": "AFK Guard triggered: %s",
+
+	"ynsafkguard.trigger.damage": "you took damage",
+	"ynsafkguard.trigger.health": "health below the configured threshold",
+	"ynsafkguard.trigger.hunger": "hunger below the configured threshold",
+	"ynsafkguard.trigger.totem": "totems of undying below the configured threshold",
+	"ynsafkguard.trigger.creeper": "a creeper is nearby",
+	"ynsafkguard.trigger.fireball": "a ghast fireball is nearby",
+	"ynsafkguard.trigger.fall": "you are falling from a dangerous height",
+
+	"ynsafkguard.hud.title": "AFK Guard ON",
+	"ynsafkguard.hud.triggered_title": "AFK Guard triggered",
+	"ynsafkguard.hud.stats": "HP %s/20   Food %s/20   Totem %s   %s FPS",
+	"ynsafkguard.hud.hint": "Press %s or ESC to release",
+	"ynsafkguard.hud.reason": "Triggered: %s",
+
+	"ynsafkguard.disconnect.title": "AFK Guard",
+	"ynsafkguard.disconnect.reason": "Disconnected to protect you: %s",
+
+	"ynsafkguard.config.title": "AFK Guard Settings",
+	"ynsafkguard.config.category": "Protection",
+	"ynsafkguard.config.apply": "Apply",
+	"ynsafkguard.config.cancel": "Cancel",
+	"ynsafkguard.config.ok": "OK",
+	"ynsafkguard.config.version": "Target: Minecraft 26.3 (Fabric)",
+	"ynsafkguard.config.intro": "While active, keyboard and mouse input can be locked (both switches are on by default) and the framerate is capped.",
+	"ynsafkguard.config.mode.note": "Each check can be Off, Singleplayer only, or Always. In singleplayer a trigger pauses the game and opens the ESC menu; Always also runs on servers, where it disconnects.",
+
+	"ynsafkguard.config.section.general": "General",
+	"ynsafkguard.config.section.status": "Status checks",
+	"ynsafkguard.config.section.entity": "Entity threats",
+	"ynsafkguard.config.section.fall": "Fall detection",
+
+	"ynsafkguard.config.hotkey": "Toggle hotkey",
+	"ynsafkguard.config.hotkey.tooltip": "Click, then press a key. Can also be changed in Options > Controls > Key Binds.",
+
+	"ynsafkguard.config.fps": "Maximum FPS while guarding",
+	"ynsafkguard.config.fps.value": "%s FPS",
+	"ynsafkguard.config.fps.tooltip": "1-60, default 10. The cap applies only while the guard is active.",
+
+	"ynsafkguard.config.lockKeyboard": "Lock keyboard input",
+	"ynsafkguard.config.lockKeyboard.tooltip": "Blocks all keys except the hotkey and ESC while the guard is active.",
+	"ynsafkguard.config.lockMouse": "Lock mouse input",
+	"ynsafkguard.config.lockMouse.tooltip": "Freezes camera movement, mouse buttons and the scroll wheel while the guard is active.",
+
+	"ynsafkguard.config.hud": "Show status HUD",
+	"ynsafkguard.config.hud.tooltip": "Shows the guard state, health, hunger, totems and FPS cap.",
+	"ynsafkguard.config.hudPosition": "HUD position",
+	"ynsafkguard.config.hudPosition.tooltip": "Where the status panel is drawn.",
+	"ynsafkguard.hudPosition.top_left": "Top left",
+	"ynsafkguard.hudPosition.top_right": "Top right",
+	"ynsafkguard.hudPosition.bottom_left": "Bottom left",
+	"ynsafkguard.hudPosition.bottom_right": "Bottom right",
+	"ynsafkguard.hudPosition.center_lower": "Center lower",
+	"ynsafkguard.hudPosition.center_upper": "Center upper",
+
+	"ynsafkguard.config.damage": "Pause or disconnect when taking damage (multiplayer)",
+	"ynsafkguard.config.damage.tooltip": "Triggers as soon as you lose health or the hurt animation starts.",
+
+	"ynsafkguard.config.health": "Pause or disconnect when health is low (multiplayer)",
+	"ynsafkguard.config.health.tooltip": "Triggers when health drops below the threshold.",
+	"ynsafkguard.config.health.threshold": "Health threshold",
+	"ynsafkguard.config.health.value": "%s / 20",
+	"ynsafkguard.config.health.threshold.tooltip": "In half-hearts: 6 points = 3 hearts.",
+
+	"ynsafkguard.config.hunger": "Pause or disconnect when hunger is low (multiplayer)",
+	"ynsafkguard.config.hunger.tooltip": "Triggers when hunger drops below the threshold.",
+	"ynsafkguard.config.hunger.threshold": "Hunger threshold",
+	"ynsafkguard.config.hunger.value": "%s / 20",
+	"ynsafkguard.config.hunger.threshold.tooltip": "In hunger points: 6 points = 3 shanks.",
+
+	"ynsafkguard.config.totem": "Pause or disconnect when totems are low (multiplayer)",
+	"ynsafkguard.config.totem.tooltip": "Triggers when the totems of undying in your inventory drop below the threshold.",
+	"ynsafkguard.config.totem.threshold": "Totem threshold",
+	"ynsafkguard.config.totem.value": "%s",
+	"ynsafkguard.config.totem.threshold.tooltip": "Counts the main inventory, hotbar and off hand. 0 never triggers.",
+
+	"ynsafkguard.config.creeper": "Pause or disconnect when a creeper is near (multiplayer)",
+	"ynsafkguard.config.creeper.tooltip": "Triggers while a living creeper is within the distance below.",
+	"ynsafkguard.config.creeper.distance": "Creeper distance",
+	"ynsafkguard.config.creeper.value": "%s blocks",
+	"ynsafkguard.config.creeper.distance.tooltip": "1-32 blocks, measured as a straight-line distance.",
+
+	"ynsafkguard.config.fireball": "Pause or disconnect when a ghast fireball is near (multiplayer)",
+	"ynsafkguard.config.fireball.tooltip": "Triggers while a fireball fired by a ghast is within the distance below.",
+	"ynsafkguard.config.fireball.distance": "Fireball distance",
+	"ynsafkguard.config.fireball.value": "%s blocks",
+	"ynsafkguard.config.fireball.distance.tooltip": "1-48 blocks. Only ghast fireballs count.",
+
+	"ynsafkguard.config.fall": "Pause or disconnect when falling too far (multiplayer)",
+	"ynsafkguard.config.fall.tooltip": "Triggers while you are falling further than the configured height.",
+	"ynsafkguard.config.fall.auto": "Auto-calculate lethal fall height",
+	"ynsafkguard.config.fall.auto.tooltip": "Estimates the threshold from current health and armour. While enabled, the manual fall height does not apply. Protection and Feather Falling are ignored, so it triggers early rather than late.",
+	"ynsafkguard.config.fall.percent": "Auto trigger percentage",
+	"ynsafkguard.config.fall.percent.value": "%s%%",
+	"ynsafkguard.config.fall.percent.tooltip": "Only used when auto-calculation is on. 100% is the estimated lethal height; lower values trigger earlier.",
+	"ynsafkguard.config.fall.height": "Fall height threshold",
+	"ynsafkguard.config.fall.value": "%s blocks",
+	"ynsafkguard.config.fall.height.tooltip": "Used only when auto-calculation is off.",
+	"ynsafkguard.config.fall.height.tooltip.inactive": "Auto-calculation is on: this manual threshold is not used.",
+	"ynsafkguard.config.fall.note": "Water, lava, ladders, elytra, riding and creative flight are ignored.",
+
+	"ynsafkguard.config.note": "All checks are off by default. Apply or OK saves changes immediately; no need to re-enable the guard.",
+
+	"ynsafkguard.mode.off": "Off",
+	"ynsafkguard.mode.singleplayer": "Singleplayer only",
+	"ynsafkguard.mode.always": "Always"
+}

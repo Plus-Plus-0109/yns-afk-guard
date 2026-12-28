@@ -1,0 +1,16 @@
+{
+	"required": true,
+	"package": "com.yanostar.ynsafkguard.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"ConfigScreenRightClickMixin",
+		"FramerateLimitTrackerMixin",
+		"KeyboardHandlerMixin",
+		"MouseHandlerMixin",
+		"ScreenAccessor",
+		"SelectionListEntryAccessor"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
