@@ -1,6 +1,6 @@
 # AGENTS.md（ynsafkguard / Minecraft 版本分支）
 
-本目录是 YanoStar's AFK Guard 的 **Minecraft 版本长期分支**，也是当前仓库的默认分支（最新稳定版本分支 `26.3`）。仓库不再保留 `main`：最新稳定的版本分支负责仓库入口文档（`README.md`、`README_zh.md`、`AGENTS.md`）与该版本的完整工程，其他 Minecraft 版本各自维护长期版本分支。当前分支的具体版本、依赖和构建目标以本分支的 `README.md`、`README_zh.md`、`gradle.properties` 和 `src/main/resources/fabric.mod.json` 为准；下面的具体事实核对于 2026-12-28（CST，UTC+8）的 26.3 基线，切换到其他版本分支或开始移植时必须逐项重新核对，不能直接沿用。
+本目录是 YanoStar's AFK Guard 的 **Minecraft 版本长期分支**，也是当前仓库的默认分支（即最新稳定版本分支）。仓库不再保留 `main`：最新稳定的版本分支负责仓库入口文档（`README.md`、`README_zh.md`、`AGENTS.md`）与该版本的完整工程，其他 Minecraft 版本各自维护长期版本分支。具体版本以本分支的 `README.md`、`README_zh.md`、`gradle.properties` 和 `src/main/resources/fabric.mod.json` 为准；下面的具体事实核对于 2026-12-28（CST，UTC+8）的 26.3 基线，切换到其他版本分支或开始移植时必须逐项重新核对，不能直接沿用。
 
 开始前先阅读本分支的英文入口 [README.md](README.md)、中文版本 [README_zh.md](README_zh.md)，以及 `build.gradle`、`gradle.properties`、`src/main/resources/fabric.mod.json`。版本号和功能会演进，发生冲突时以本分支源码、构建配置和实际运行结果为准。
 
@@ -94,7 +94,7 @@
 
 ## 多版本分支与 Git 工作流
 
-- 仓库不保留长期 `main` 分支：默认分支由最新稳定的 Minecraft 版本长期分支担任（当前为 `26.3`），其他 Minecraft 版本各自使用长期版本分支（如未来的 `26.4`）。默认分支同时保存仓库入口文档与该版本的完整 Gradle 工程；当更新的版本稳定并切换默认分支时，迁移仓库入口文档并同步本规则与保护设置。
+- 仓库不保留长期 `main` 分支：默认分支由最新稳定的 Minecraft 版本长期分支担任，其他 Minecraft 版本各自使用长期版本分支。默认分支同时保存仓库入口文档与该版本的完整 Gradle 工程；当更新的版本稳定并切换默认分支时，迁移仓库入口文档并同步本规则与保护设置。
 - 本分支只处理自己的 Minecraft 版本。日常开发从目标版本分支创建短期工作分支（建议 `feat/<mc版本>-<主题>`、`fix/<mc版本>-<主题>`、`docs/<mc版本>-<主题>`），完成后向对应版本分支提 PR；不要向已删除的 `main` 提 PR。默认分支上的仓库级文档修改同样走短期分支和 PR。
 - 不要将不同版本分支整体互相 merge 或 rebase；共享修复使用 `cherry-pick` 只移植目标提交，并在目标版本重新核对依赖、游戏映射、Mixin 目标、语言文件与默认值。其他版本分支上的 README/AGENTS 历史副本不能覆盖最新版本分支的文档与规则；具体代码、资源和构建事实则以当前工作分支的源码与配置为准。
 - 各长期分支由 GitHub 分支保护约束：要求 PR、禁止直接推送、强制推送和删除，管理员不例外。除非用户在当前任务中明确要求推送或等效远程操作，否则不要推送；`git push --force`、删除远程分支或标签、创建或修改 Release 都必须获得当次明确授权。
@@ -104,7 +104,7 @@
 
 ## README 与 AGENTS 维护规则
 
-- `README.md`、`README_zh.md`、`AGENTS.md` 只在**当前最新版本分支**（当前为默认分支 `26.3`）修改。其他版本分支（如 `26.4`）不得独立修改、补写或“顺手同步”这三个文件。
+- `README.md`、`README_zh.md`、`AGENTS.md` 只在**当前最新版本分支**（即仓库默认分支）修改。其他版本分支不得独立修改、补写或“顺手同步”这三个文件。最新版本分支以仓库默认分支为准，不在规则中固定为某个版本号。
 - 旧版本分支中的 README/AGENTS 只是派生时的历史快照。发生差异时，以最新版本分支内的 `README.md`、`README_zh.md`、`AGENTS.md` 为准；开始旧版本开发或修复前，先核对最新版本分支内的文档和规则。旧版本分支的源码、资源和构建事实仍以该分支自己的文件为准。
 - 只有某个新版本分支准备好成为最新版本并切换默认分支时，才在该分支上统一更新 README、AGENTS、版本导航与发布说明，再完成默认分支切换。
 - 最新版本分支上的 README/AGENTS 修改仍需通过短期分支与 PR，并保持中英文 README 同步。
